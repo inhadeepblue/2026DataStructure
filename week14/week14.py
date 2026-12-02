@@ -38,11 +38,9 @@ kiosk = Queue()
 kiosk.enqueue("김예은")
 kiosk.enqueue("고수민")
 kiosk.enqueue("정근영")
-print(kiosk.size())
-print(kiosk.dequeue())
-kiosk.dequeue()
-print(kiosk.size())
-print(kiosk.dequeue())
-print(kiosk.size())
-print(kiosk.dequeue())
-print(kiosk.size())
+
+for i in range(kiosk.size()):
+    print(i+1, kiosk.dequeue())
+
+for _ in range(1):  # 강제로 예외 발생, kiosk.size() 사용 시 위 반복문에서 dequeue로 이미 큐가 비워진 상태
+    print(kiosk.dequeue())
